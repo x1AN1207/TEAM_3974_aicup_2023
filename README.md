@@ -7,7 +7,7 @@
 
 本專案為 **TEAM_3974** 參與教育部 **AI CUP 2023 秋季賽「隱私保護與醫學數據標準化競賽：解碼臨床病例、讓數據說故事」** 的實作程式碼與訓練資料集。
 
-專案採用生成式語言模型微調（Generative Supervised Fine-Tuning）策略，基於開源模型 [`EleutherAI/pythia-160m-deduped`](https://huggingface.co/EleutherAI/pythia-160m-deduped) 對臨床病理與病歷文本進行微調，同時完成**受保護健康資訊（PHI）擷取**與**時間資訊正規化（Temporal Normalization）**兩項任務。
+專案採用生成式語言模型微調（Generative Supervised Fine-Tuning）策略，基於開源模型 [`EleutherAI/pythia-160m-deduped`](https://huggingface.co/EleutherAI/pythia-160m-deduped) 對臨床病理與病歷文本進行微調，同時完成**受保護健康資訊（PHI）擷取**與**時間資訊正規化（Temporal Normalization**兩項任務。
 
 ---
 
